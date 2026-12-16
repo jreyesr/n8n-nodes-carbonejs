@@ -1,3 +1,7 @@
+## v1.3.1 [2026-12-15]
+
+- Upgrade the version of Carbone so the Convert to PDF operation works again on newer versions of LibreOffice (closes [#17](https://github.com/jreyesr/n8n-nodes-carbonejs/pull/17))
+
 ## v1.3.0 [2026-02-02]
 
 - Allow this node to render any files that are supported by Carbone. Many thanks to [@sweenu](https://github.com/sweenu) for the PR [#16](https://github.com/jreyesr/n8n-nodes-carbonejs/pull/16)
